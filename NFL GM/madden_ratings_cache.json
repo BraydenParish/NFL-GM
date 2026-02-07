@@ -1,0 +1,2084 @@
+[
+  {
+    "name": "Josh Allen",
+    "position": "QB",
+    "ovr": 99,
+    "team_abbr": "BUF"
+  },
+  {
+    "name": "James Cook",
+    "position": "HB",
+    "ovr": 93,
+    "team_abbr": "BUF"
+  },
+  {
+    "name": "Dion Dawkins",
+    "position": "LT",
+    "ovr": 88,
+    "team_abbr": "BUF"
+  },
+  {
+    "name": "Gregory Rousseau",
+    "position": "LEDG",
+    "ovr": 88,
+    "team_abbr": "BUF"
+  },
+  {
+    "name": "Joey Bosa",
+    "position": "REDG",
+    "ovr": 86,
+    "team_abbr": "BUF"
+  },
+  {
+    "name": "Spencer Brown",
+    "position": "RT",
+    "ovr": 85,
+    "team_abbr": "BUF"
+  },
+  {
+    "name": "Taron Johnson",
+    "position": "CB",
+    "ovr": 84,
+    "team_abbr": "BUF"
+  },
+  {
+    "name": "Christian Benford",
+    "position": "CB",
+    "ovr": 83,
+    "team_abbr": "BUF"
+  },
+  {
+    "name": "Matt Milano",
+    "position": "WILL",
+    "ovr": 83,
+    "team_abbr": "BUF"
+  },
+  {
+    "name": "Reggie Gilliam",
+    "position": "FB",
+    "ovr": 83,
+    "team_abbr": "BUF"
+  },
+  {
+    "name": "Terrel Bernard",
+    "position": "MIKE",
+    "ovr": 83,
+    "team_abbr": "BUF"
+  },
+  {
+    "name": "Ed Oliver",
+    "position": "DT",
+    "ovr": 82,
+    "team_abbr": "BUF"
+  },
+  {
+    "name": "Khalil Shakir",
+    "position": "WR",
+    "ovr": 82,
+    "team_abbr": "BUF"
+  },
+  {
+    "name": "Connor McGovern",
+    "position": "C",
+    "ovr": 81,
+    "team_abbr": "BUF"
+  },
+  {
+    "name": "Dalton Kincaid",
+    "position": "TE",
+    "ovr": 81,
+    "team_abbr": "BUF"
+  },
+  {
+    "name": "DaQuan Jones",
+    "position": "DT",
+    "ovr": 81,
+    "team_abbr": "BUF"
+  },
+  {
+    "name": "Cole Bishop",
+    "position": "FS",
+    "ovr": 80,
+    "team_abbr": "BUF"
+  },
+  {
+    "name": "David Edwards",
+    "position": "LG",
+    "ovr": 79,
+    "team_abbr": "BUF"
+  },
+  {
+    "name": "Matt Prater",
+    "position": "K",
+    "ovr": 79,
+    "team_abbr": "BUF"
+  },
+  {
+    "name": "Brandin Cooks",
+    "position": "WR",
+    "ovr": 78,
+    "team_abbr": "BUF"
+  },
+  {
+    "name": "Maxwell Hairston",
+    "position": "CB",
+    "ovr": 78,
+    "team_abbr": "BUF"
+  },
+  {
+    "name": "Taylor Rapp",
+    "position": "SS",
+    "ovr": 77,
+    "team_abbr": "BUF"
+  },
+  {
+    "name": "Tre'Davious White",
+    "position": "CB",
+    "ovr": 77,
+    "team_abbr": "BUF"
+  },
+  {
+    "name": "Dawson Knox",
+    "position": "TE",
+    "ovr": 76,
+    "team_abbr": "BUF"
+  },
+  {
+    "name": "Jordan Poyer",
+    "position": "SS",
+    "ovr": 76,
+    "team_abbr": "BUF"
+  },
+  {
+    "name": "Josh Palmer",
+    "position": "WR",
+    "ovr": 76,
+    "team_abbr": "BUF"
+  },
+  {
+    "name": "Mitch Wishnowsky",
+    "position": "P",
+    "ovr": 76,
+    "team_abbr": "BUF"
+  },
+  {
+    "name": "Keon Coleman",
+    "position": "WR",
+    "ovr": 75,
+    "team_abbr": "BUF"
+  },
+  {
+    "name": "Ray Davis",
+    "position": "HB",
+    "ovr": 75,
+    "team_abbr": "BUF"
+  },
+  {
+    "name": "Cam Lewis",
+    "position": "SS",
+    "ovr": 74,
+    "team_abbr": "BUF"
+  },
+  {
+    "name": "Curtis Samuel",
+    "position": "WR",
+    "ovr": 74,
+    "team_abbr": "BUF"
+  },
+  {
+    "name": "Ty Johnson",
+    "position": "HB",
+    "ovr": 74,
+    "team_abbr": "BUF"
+  },
+  {
+    "name": "Tyler Bass",
+    "position": "K",
+    "ovr": 74,
+    "team_abbr": "BUF"
+  },
+  {
+    "name": "Tyreek Hill",
+    "position": "WR",
+    "ovr": 92,
+    "team_abbr": "MIA"
+  },
+  {
+    "name": "Minkah Fitzpatrick",
+    "position": "FS",
+    "ovr": 89,
+    "team_abbr": "MIA"
+  },
+  {
+    "name": "De'Von Achane",
+    "position": "HB",
+    "ovr": 87,
+    "team_abbr": "MIA"
+  },
+  {
+    "name": "Jaylen Waddle",
+    "position": "WR",
+    "ovr": 86,
+    "team_abbr": "MIA"
+  },
+  {
+    "name": "Zach Sieler",
+    "position": "DT",
+    "ovr": 84,
+    "team_abbr": "MIA"
+  },
+  {
+    "name": "Darren Waller",
+    "position": "TE",
+    "ovr": 83,
+    "team_abbr": "MIA"
+  },
+  {
+    "name": "Jordyn Brooks",
+    "position": "MIKE",
+    "ovr": 82,
+    "team_abbr": "MIA"
+  },
+  {
+    "name": "Rasul Douglas",
+    "position": "CB",
+    "ovr": 82,
+    "team_abbr": "MIA"
+  },
+  {
+    "name": "Bradley Chubb",
+    "position": "REDG",
+    "ovr": 78,
+    "team_abbr": "MIA"
+  },
+  {
+    "name": "Jake Bailey",
+    "position": "P",
+    "ovr": 78,
+    "team_abbr": "MIA"
+  },
+  {
+    "name": "James Daniels",
+    "position": "RG",
+    "ovr": 78,
+    "team_abbr": "MIA"
+  },
+  {
+    "name": "Jason Sanders",
+    "position": "K",
+    "ovr": 77,
+    "team_abbr": "MIA"
+  },
+  {
+    "name": "Tyrel Dodson",
+    "position": "WILL",
+    "ovr": 77,
+    "team_abbr": "MIA"
+  },
+  {
+    "name": "Jack Jones",
+    "position": "CB",
+    "ovr": 76,
+    "team_abbr": "MIA"
+  },
+  {
+    "name": "Kader Kohou",
+    "position": "CB",
+    "ovr": 76,
+    "team_abbr": "MIA"
+  },
+  {
+    "name": "Alexander Mattison",
+    "position": "HB",
+    "ovr": 75,
+    "team_abbr": "MIA"
+  },
+  {
+    "name": "Alec Ingold",
+    "position": "FB",
+    "ovr": 74,
+    "team_abbr": "MIA"
+  },
+  {
+    "name": "Austin Jackson",
+    "position": "RT",
+    "ovr": 73,
+    "team_abbr": "MIA"
+  },
+  {
+    "name": "Ifeatu Melifonwu",
+    "position": "SS",
+    "ovr": 74,
+    "team_abbr": "MIA"
+  },
+  {
+    "name": "Nick Westbrook-Ikhine",
+    "position": "WR",
+    "ovr": 74,
+    "team_abbr": "MIA"
+  },
+  {
+    "name": "Tua Tagovailoa",
+    "position": "QB",
+    "ovr": 74,
+    "team_abbr": "MIA"
+  },
+  {
+    "name": "Jaylen Wright",
+    "position": "HB",
+    "ovr": 73,
+    "team_abbr": "MIA"
+  },
+  {
+    "name": "Malik Washington",
+    "position": "WR",
+    "ovr": 73,
+    "team_abbr": "MIA"
+  },
+  {
+    "name": "Ollie Gordon II",
+    "position": "HB",
+    "ovr": 73,
+    "team_abbr": "MIA"
+  },
+  {
+    "name": "Julius Brents",
+    "position": "CB",
+    "ovr": 72,
+    "team_abbr": "MIA"
+  },
+  {
+    "name": "Cedrick Wilson",
+    "position": "WR",
+    "ovr": 71,
+    "team_abbr": "MIA"
+  },
+  {
+    "name": "Christian Gonzalez",
+    "position": "CB",
+    "ovr": 97,
+    "team_abbr": "NE"
+  },
+  {
+    "name": "Drake Maye",
+    "position": "QB",
+    "ovr": 94,
+    "team_abbr": "NE"
+  },
+  {
+    "name": "Stefon Diggs",
+    "position": "WR",
+    "ovr": 87,
+    "team_abbr": "NE"
+  },
+  {
+    "name": "Hunter Henry",
+    "position": "TE",
+    "ovr": 85,
+    "team_abbr": "NE"
+  },
+  {
+    "name": "Carlton Davis III",
+    "position": "CB",
+    "ovr": 85,
+    "team_abbr": "NE"
+  },
+  {
+    "name": "Robert Spillane",
+    "position": "MIKE",
+    "ovr": 85,
+    "team_abbr": "NE"
+  },
+  {
+    "name": "Harold Landry III",
+    "position": "REDG",
+    "ovr": 82,
+    "team_abbr": "NE"
+  },
+  {
+    "name": "Marcus Jones",
+    "position": "CB",
+    "ovr": 82,
+    "team_abbr": "NE"
+  },
+  {
+    "name": "TreVeyon Henderson",
+    "position": "HB",
+    "ovr": 82,
+    "team_abbr": "NE"
+  },
+  {
+    "name": "Christian Barmore",
+    "position": "DT",
+    "ovr": 81,
+    "team_abbr": "NE"
+  },
+  {
+    "name": "Kayshon Boutte",
+    "position": "WR",
+    "ovr": 80,
+    "team_abbr": "NE"
+  },
+  {
+    "name": "Craig Woodson",
+    "position": "SS",
+    "ovr": 79,
+    "team_abbr": "NE"
+  },
+  {
+    "name": "Antonio Gibson",
+    "position": "HB",
+    "ovr": 78,
+    "team_abbr": "NE"
+  },
+  {
+    "name": "Bryce Baringer",
+    "position": "P",
+    "ovr": 78,
+    "team_abbr": "NE"
+  },
+  {
+    "name": "Jaylinn Hawkins",
+    "position": "FS",
+    "ovr": 78,
+    "team_abbr": "NE"
+  },
+  {
+    "name": "Anfernee Jennings",
+    "position": "REDG",
+    "ovr": 77,
+    "team_abbr": "NE"
+  },
+  {
+    "name": "Demario Douglas",
+    "position": "WR",
+    "ovr": 77,
+    "team_abbr": "NE"
+  },
+  {
+    "name": "Mack Hollins",
+    "position": "WR",
+    "ovr": 77,
+    "team_abbr": "NE"
+  },
+  {
+    "name": "Rhamondre Stevenson",
+    "position": "HB",
+    "ovr": 77,
+    "team_abbr": "NE"
+  },
+  {
+    "name": "Andres Borregales",
+    "position": "K",
+    "ovr": 74,
+    "team_abbr": "NE"
+  },
+  {
+    "name": "Kyle Williams",
+    "position": "WR",
+    "ovr": 73,
+    "team_abbr": "NE"
+  },
+  {
+    "name": "Jack Westover",
+    "position": "FB",
+    "ovr": 72,
+    "team_abbr": "NE"
+  },
+  {
+    "name": "Marte Mapu",
+    "position": "MIKE",
+    "ovr": 71,
+    "team_abbr": "NE"
+  },
+  {
+    "name": "Alex Austin",
+    "position": "CB",
+    "ovr": 70,
+    "team_abbr": "NE"
+  },
+  {
+    "name": "Nick Folk",
+    "position": "K",
+    "ovr": 88,
+    "team_abbr": "NYJ"
+  },
+  {
+    "name": "Breece Hall",
+    "position": "HB",
+    "ovr": 86,
+    "team_abbr": "NYJ"
+  },
+  {
+    "name": "Garrett Wilson",
+    "position": "WR",
+    "ovr": 86,
+    "team_abbr": "NYJ"
+  },
+  {
+    "name": "Josh Reynolds",
+    "position": "WR",
+    "ovr": 83,
+    "team_abbr": "NYJ"
+  },
+  {
+    "name": "Will McDonald IV",
+    "position": "REDG",
+    "ovr": 78,
+    "team_abbr": "NYJ"
+  },
+  {
+    "name": "Andre Cisco",
+    "position": "FS",
+    "ovr": 77,
+    "team_abbr": "NYJ"
+  },
+  {
+    "name": "Jermaine Johnson",
+    "position": "REDG",
+    "ovr": 77,
+    "team_abbr": "NYJ"
+  },
+  {
+    "name": "Brandon Stephens",
+    "position": "CB",
+    "ovr": 76,
+    "team_abbr": "NYJ"
+  },
+  {
+    "name": "Tony Adams",
+    "position": "SS",
+    "ovr": 76,
+    "team_abbr": "NYJ"
+  },
+  {
+    "name": "Adonai Mitchell",
+    "position": "WR",
+    "ovr": 75,
+    "team_abbr": "NYJ"
+  },
+  {
+    "name": "Jarvis Brownlee Jr.",
+    "position": "CB",
+    "ovr": 75,
+    "team_abbr": "NYJ"
+  },
+  {
+    "name": "Alijah Vera-Tucker",
+    "position": "RG",
+    "ovr": 75,
+    "team_abbr": "NYJ"
+  },
+  {
+    "name": "John Simpson",
+    "position": "LG",
+    "ovr": 76,
+    "team_abbr": "NYJ"
+  },
+  {
+    "name": "Olumuyiwa Fashanu",
+    "position": "LT",
+    "ovr": 74,
+    "team_abbr": "NYJ"
+  },
+  {
+    "name": "Khalil Herbert",
+    "position": "HB",
+    "ovr": 74,
+    "team_abbr": "NYJ"
+  },
+  {
+    "name": "Austin McNamara",
+    "position": "P",
+    "ovr": 73,
+    "team_abbr": "NYJ"
+  },
+  {
+    "name": "John Metchie",
+    "position": "WR",
+    "ovr": 73,
+    "team_abbr": "NYJ"
+  },
+  {
+    "name": "Braelon Allen",
+    "position": "HB",
+    "ovr": 72,
+    "team_abbr": "NYJ"
+  },
+  {
+    "name": "Isaiah Oliver",
+    "position": "SS",
+    "ovr": 72,
+    "team_abbr": "NYJ"
+  },
+  {
+    "name": "Josh Myers",
+    "position": "C",
+    "ovr": 71,
+    "team_abbr": "NYJ"
+  },
+  {
+    "name": "Justin Fields",
+    "position": "QB",
+    "ovr": 72,
+    "team_abbr": "NYJ"
+  },
+  {
+    "name": "Malachi Moore",
+    "position": "FS",
+    "ovr": 71,
+    "team_abbr": "NYJ"
+  },
+  {
+    "name": "Micheal Clemons",
+    "position": "REDG",
+    "ovr": 72,
+    "team_abbr": "NYJ"
+  },
+  {
+    "name": "Isaiah Davis",
+    "position": "HB",
+    "ovr": 70,
+    "team_abbr": "NYJ"
+  },
+  {
+    "name": "Tyler Johnson",
+    "position": "WR",
+    "ovr": 70,
+    "team_abbr": "NYJ"
+  },
+  {
+    "name": "Chris Jones",
+    "position": "DT",
+    "ovr": 95,
+    "team_abbr": "KC"
+  },
+  {
+    "name": "Trent McDuffie",
+    "position": "CB",
+    "ovr": 94,
+    "team_abbr": "KC"
+  },
+  {
+    "name": "Patrick Mahomes",
+    "position": "QB",
+    "ovr": 92,
+    "team_abbr": "KC"
+  },
+  {
+    "name": "Drue Tranquill",
+    "position": "WILL",
+    "ovr": 89,
+    "team_abbr": "KC"
+  },
+  {
+    "name": "Travis Kelce",
+    "position": "TE",
+    "ovr": 87,
+    "team_abbr": "KC"
+  },
+  {
+    "name": "Rashee Rice",
+    "position": "WR",
+    "ovr": 85,
+    "team_abbr": "KC"
+  },
+  {
+    "name": "Harrison Butker",
+    "position": "K",
+    "ovr": 81,
+    "team_abbr": "KC"
+  },
+  {
+    "name": "Nick Bolton",
+    "position": "MIKE",
+    "ovr": 81,
+    "team_abbr": "KC"
+  },
+  {
+    "name": "Bryan Cook",
+    "position": "FS",
+    "ovr": 80,
+    "team_abbr": "KC"
+  },
+  {
+    "name": "Jaylen Watson",
+    "position": "CB",
+    "ovr": 79,
+    "team_abbr": "KC"
+  },
+  {
+    "name": "Kareem Hunt",
+    "position": "HB",
+    "ovr": 79,
+    "team_abbr": "KC"
+  },
+  {
+    "name": "Xavier Worthy",
+    "position": "WR",
+    "ovr": 79,
+    "team_abbr": "KC"
+  },
+  {
+    "name": "Marquise Brown",
+    "position": "WR",
+    "ovr": 78,
+    "team_abbr": "KC"
+  },
+  {
+    "name": "JuJu Smith-Schuster",
+    "position": "WR",
+    "ovr": 77,
+    "team_abbr": "KC"
+  },
+  {
+    "name": "Kristian Fulton",
+    "position": "CB",
+    "ovr": 77,
+    "team_abbr": "KC"
+  },
+  {
+    "name": "Chamarri Conner",
+    "position": "SS",
+    "ovr": 76,
+    "team_abbr": "KC"
+  },
+  {
+    "name": "Isiah Pacheco",
+    "position": "HB",
+    "ovr": 76,
+    "team_abbr": "KC"
+  },
+  {
+    "name": "Noah Gray",
+    "position": "TE",
+    "ovr": 75,
+    "team_abbr": "KC"
+  },
+  {
+    "name": "Jawaan Taylor",
+    "position": "RT",
+    "ovr": 74,
+    "team_abbr": "KC"
+  },
+  {
+    "name": "Matt Araiza",
+    "position": "P",
+    "ovr": 75,
+    "team_abbr": "KC"
+  },
+  {
+    "name": "Dameon Pierce",
+    "position": "HB",
+    "ovr": 74,
+    "team_abbr": "KC"
+  },
+  {
+    "name": "Joshua Williams",
+    "position": "CB",
+    "ovr": 74,
+    "team_abbr": "KC"
+  },
+  {
+    "name": "Brashard Smith",
+    "position": "HB",
+    "ovr": 73,
+    "team_abbr": "KC"
+  },
+  {
+    "name": "Jaden Hicks",
+    "position": "SS",
+    "ovr": 73,
+    "team_abbr": "KC"
+  },
+  {
+    "name": "Nazeeh Johnson",
+    "position": "CB",
+    "ovr": 73,
+    "team_abbr": "KC"
+  },
+  {
+    "name": "Nohl Williams",
+    "position": "CB",
+    "ovr": 73,
+    "team_abbr": "KC"
+  },
+  {
+    "name": "Patrick Surtain II",
+    "position": "CB",
+    "ovr": 97,
+    "team_abbr": "DEN"
+  },
+  {
+    "name": "Zach Allen",
+    "position": "DT",
+    "ovr": 91,
+    "team_abbr": "DEN"
+  },
+  {
+    "name": "Nik Bonitto",
+    "position": "REDG",
+    "ovr": 88,
+    "team_abbr": "DEN"
+  },
+  {
+    "name": "Talanoa Hufanga",
+    "position": "SS",
+    "ovr": 88,
+    "team_abbr": "DEN"
+  },
+  {
+    "name": "Courtland Sutton",
+    "position": "WR",
+    "ovr": 87,
+    "team_abbr": "DEN"
+  },
+  {
+    "name": "Brandon Jones",
+    "position": "FS",
+    "ovr": 83,
+    "team_abbr": "DEN"
+  },
+  {
+    "name": "Jonathon Cooper",
+    "position": "LEDG",
+    "ovr": 83,
+    "team_abbr": "DEN"
+  },
+  {
+    "name": "Bo Nix",
+    "position": "QB",
+    "ovr": 81,
+    "team_abbr": "DEN"
+  },
+  {
+    "name": "Jeremy Crawshaw",
+    "position": "P",
+    "ovr": 79,
+    "team_abbr": "DEN"
+  },
+  {
+    "name": "RJ Harvey",
+    "position": "HB",
+    "ovr": 79,
+    "team_abbr": "DEN"
+  },
+  {
+    "name": "Troy Franklin",
+    "position": "WR",
+    "ovr": 79,
+    "team_abbr": "DEN"
+  },
+  {
+    "name": "Evan Engram",
+    "position": "TE",
+    "ovr": 78,
+    "team_abbr": "DEN"
+  },
+  {
+    "name": "Marvin Mims Jr.",
+    "position": "WR",
+    "ovr": 78,
+    "team_abbr": "DEN"
+  },
+  {
+    "name": "Wil Lutz",
+    "position": "K",
+    "ovr": 78,
+    "team_abbr": "DEN"
+  },
+  {
+    "name": "Riley Moss",
+    "position": "CB",
+    "ovr": 77,
+    "team_abbr": "DEN"
+  },
+  {
+    "name": "Ja'Quan McMillian",
+    "position": "CB",
+    "ovr": 76,
+    "team_abbr": "DEN"
+  },
+  {
+    "name": "Quinn Meinerz",
+    "position": "RG",
+    "ovr": 77,
+    "team_abbr": "DEN"
+  },
+  {
+    "name": "Ben Powers",
+    "position": "LG",
+    "ovr": 74,
+    "team_abbr": "DEN"
+  },
+  {
+    "name": "Jahdae Barron",
+    "position": "CB",
+    "ovr": 75,
+    "team_abbr": "DEN"
+  },
+  {
+    "name": "P.J. Locke",
+    "position": "FS",
+    "ovr": 74,
+    "team_abbr": "DEN"
+  },
+  {
+    "name": "Kris Abrams-Draine",
+    "position": "CB",
+    "ovr": 73,
+    "team_abbr": "DEN"
+  },
+  {
+    "name": "Pat Bryant",
+    "position": "WR",
+    "ovr": 72,
+    "team_abbr": "DEN"
+  },
+  {
+    "name": "Adam Trautman",
+    "position": "TE",
+    "ovr": 72,
+    "team_abbr": "DEN"
+  },
+  {
+    "name": "Jaleel McLaughlin",
+    "position": "HB",
+    "ovr": 71,
+    "team_abbr": "DEN"
+  },
+  {
+    "name": "Garett Bolles",
+    "position": "LT",
+    "ovr": 72,
+    "team_abbr": "DEN"
+  },
+  {
+    "name": "Maxx Crosby",
+    "position": "LEDG",
+    "ovr": 98,
+    "team_abbr": "LV"
+  },
+  {
+    "name": "Brock Bowers",
+    "position": "TE",
+    "ovr": 89,
+    "team_abbr": "LV"
+  },
+  {
+    "name": "Ashton Jeanty",
+    "position": "HB",
+    "ovr": 83,
+    "team_abbr": "LV"
+  },
+  {
+    "name": "Jeremy Chinn",
+    "position": "SS",
+    "ovr": 82,
+    "team_abbr": "LV"
+  },
+  {
+    "name": "A.J. Cole III",
+    "position": "P",
+    "ovr": 79,
+    "team_abbr": "LV"
+  },
+  {
+    "name": "Tre Tucker",
+    "position": "WR",
+    "ovr": 78,
+    "team_abbr": "LV"
+  },
+  {
+    "name": "Daniel Carlson",
+    "position": "K",
+    "ovr": 77,
+    "team_abbr": "LV"
+  },
+  {
+    "name": "Eric Stokes",
+    "position": "CB",
+    "ovr": 77,
+    "team_abbr": "LV"
+  },
+  {
+    "name": "Michael Mayer",
+    "position": "TE",
+    "ovr": 77,
+    "team_abbr": "LV"
+  },
+  {
+    "name": "Raheem Mostert",
+    "position": "HB",
+    "ovr": 75,
+    "team_abbr": "LV"
+  },
+  {
+    "name": "Tyler Lockett",
+    "position": "WR",
+    "ovr": 75,
+    "team_abbr": "LV"
+  },
+  {
+    "name": "Darien Porter",
+    "position": "CB",
+    "ovr": 74,
+    "team_abbr": "LV"
+  },
+  {
+    "name": "Kolton Miller",
+    "position": "LT",
+    "ovr": 74,
+    "team_abbr": "LV"
+  },
+  {
+    "name": "Jamal Adams",
+    "position": "SS",
+    "ovr": 73,
+    "team_abbr": "LV"
+  },
+  {
+    "name": "Lonnie Johnson Jr",
+    "position": "FS",
+    "ovr": 73,
+    "team_abbr": "LV"
+  },
+  {
+    "name": "Tyree Wilson",
+    "position": "REDG",
+    "ovr": 73,
+    "team_abbr": "LV"
+  },
+  {
+    "name": "Zamir White",
+    "position": "HB",
+    "ovr": 73,
+    "team_abbr": "LV"
+  },
+  {
+    "name": "Darnay Holmes",
+    "position": "CB",
+    "ovr": 72,
+    "team_abbr": "LV"
+  },
+  {
+    "name": "Delmar Glaze",
+    "position": "RT",
+    "ovr": 71,
+    "team_abbr": "LV"
+  },
+  {
+    "name": "Jack Bech",
+    "position": "WR",
+    "ovr": 72,
+    "team_abbr": "LV"
+  },
+  {
+    "name": "Kyu Blu Kelly",
+    "position": "CB",
+    "ovr": 72,
+    "team_abbr": "LV"
+  },
+  {
+    "name": "Isaiah Pola-Mao",
+    "position": "FS",
+    "ovr": 71,
+    "team_abbr": "LV"
+  },
+  {
+    "name": "Geno Smith",
+    "position": "QB",
+    "ovr": 70,
+    "team_abbr": "LV"
+  },
+  {
+    "name": "Decamerion Richardson",
+    "position": "CB",
+    "ovr": 69,
+    "team_abbr": "LV"
+  },
+  {
+    "name": "Ian Thomas",
+    "position": "TE",
+    "ovr": 70,
+    "team_abbr": "LV"
+  },
+  {
+    "name": "Derwin James Jr",
+    "position": "SS",
+    "ovr": 93,
+    "team_abbr": "LAC"
+  },
+  {
+    "name": "Justin Herbert",
+    "position": "QB",
+    "ovr": 89,
+    "team_abbr": "LAC"
+  },
+  {
+    "name": "Odafe Oweh",
+    "position": "LEDG",
+    "ovr": 88,
+    "team_abbr": "LAC"
+  },
+  {
+    "name": "Keenan Allen",
+    "position": "WR",
+    "ovr": 83,
+    "team_abbr": "LAC"
+  },
+  {
+    "name": "Ladd McConkey",
+    "position": "WR",
+    "ovr": 83,
+    "team_abbr": "LAC"
+  },
+  {
+    "name": "Cameron Dicker",
+    "position": "K",
+    "ovr": 82,
+    "team_abbr": "LAC"
+  },
+  {
+    "name": "Daiyan Henley",
+    "position": "WILL",
+    "ovr": 82,
+    "team_abbr": "LAC"
+  },
+  {
+    "name": "Donte Jackson",
+    "position": "CB",
+    "ovr": 82,
+    "team_abbr": "LAC"
+  },
+  {
+    "name": "Omarion Hampton",
+    "position": "HB",
+    "ovr": 81,
+    "team_abbr": "LAC"
+  },
+  {
+    "name": "J.K. Scott",
+    "position": "P",
+    "ovr": 80,
+    "team_abbr": "LAC"
+  },
+  {
+    "name": "Najee Harris",
+    "position": "HB",
+    "ovr": 80,
+    "team_abbr": "LAC"
+  },
+  {
+    "name": "Quentin Johnston",
+    "position": "WR",
+    "ovr": 80,
+    "team_abbr": "LAC"
+  },
+  {
+    "name": "Tarheeb Still",
+    "position": "CB",
+    "ovr": 80,
+    "team_abbr": "LAC"
+  },
+  {
+    "name": "Tony Jefferson II",
+    "position": "SS",
+    "ovr": 80,
+    "team_abbr": "LAC"
+  },
+  {
+    "name": "Elijah Molden",
+    "position": "FS",
+    "ovr": 79,
+    "team_abbr": "LAC"
+  },
+  {
+    "name": "Zion Johnson",
+    "position": "LG",
+    "ovr": 77,
+    "team_abbr": "LAC"
+  },
+  {
+    "name": "Benjamin St-Juste",
+    "position": "CB",
+    "ovr": 77,
+    "team_abbr": "LAC"
+  },
+  {
+    "name": "Kimani Vidal",
+    "position": "HB",
+    "ovr": 77,
+    "team_abbr": "LAC"
+  },
+  {
+    "name": "Denzel Perryman",
+    "position": "MIKE",
+    "ovr": 76,
+    "team_abbr": "LAC"
+  },
+  {
+    "name": "Joe Alt",
+    "position": "RT",
+    "ovr": 76,
+    "team_abbr": "LAC"
+  },
+  {
+    "name": "Rashawn Slater",
+    "position": "LT",
+    "ovr": 90,
+    "team_abbr": "LAC"
+  },
+  {
+    "name": "Bradley Bozeman",
+    "position": "C",
+    "ovr": 75,
+    "team_abbr": "LAC"
+  },
+  {
+    "name": "Cam Hart",
+    "position": "CB",
+    "ovr": 73,
+    "team_abbr": "LAC"
+  },
+  {
+    "name": "Mekhi Becton",
+    "position": "RG",
+    "ovr": 73,
+    "team_abbr": "LAC"
+  },
+  {
+    "name": "Tre Harris",
+    "position": "WR",
+    "ovr": 73,
+    "team_abbr": "LAC"
+  },
+  {
+    "name": "Tyler Conklin",
+    "position": "TE",
+    "ovr": 76,
+    "team_abbr": "LAC"
+  },
+  {
+    "name": "Junior Colson",
+    "position": "MIKE",
+    "ovr": 71,
+    "team_abbr": "LAC"
+  },
+  {
+    "name": "Derius Davis",
+    "position": "WR",
+    "ovr": 70,
+    "team_abbr": "LAC"
+  },
+  {
+    "name": "Lane Johnson",
+    "position": "RT",
+    "ovr": 65,
+    "team_abbr": "PHI"
+  },
+  {
+    "name": "Saquon Barkley",
+    "position": "HB",
+    "ovr": 92,
+    "team_abbr": "PHI"
+  },
+  {
+    "name": "DeVonta Smith",
+    "position": "WR",
+    "ovr": 91,
+    "team_abbr": "PHI"
+  },
+  {
+    "name": "Jordan Mailata",
+    "position": "LT",
+    "ovr": 68,
+    "team_abbr": "PHI"
+  },
+  {
+    "name": "Zack Baun",
+    "position": "WILL",
+    "ovr": 53,
+    "team_abbr": "PHI"
+  },
+  {
+    "name": "A.J. Brown",
+    "position": "WR",
+    "ovr": 89,
+    "team_abbr": "PHI"
+  },
+  {
+    "name": "Jalen Carter",
+    "position": "DT",
+    "ovr": 98,
+    "team_abbr": "PHI"
+  },
+  {
+    "name": "Quinyon Mitchell",
+    "position": "CB",
+    "ovr": 89,
+    "team_abbr": "PHI"
+  },
+  {
+    "name": "Dallas Goedert",
+    "position": "TE",
+    "ovr": 88,
+    "team_abbr": "PHI"
+  },
+  {
+    "name": "Cooper DeJean",
+    "position": "CB",
+    "ovr": 85,
+    "team_abbr": "PHI"
+  },
+  {
+    "name": "Landon Dickerson",
+    "position": "LG",
+    "ovr": 69,
+    "team_abbr": "PHI"
+  },
+  {
+    "name": "Jalen Hurts",
+    "position": "QB",
+    "ovr": 83,
+    "team_abbr": "PHI"
+  },
+  {
+    "name": "Nolan Smith Jr",
+    "position": "LEDG",
+    "ovr": 83,
+    "team_abbr": "PHI"
+  },
+  {
+    "name": "Jordan Davis",
+    "position": "DT",
+    "ovr": 90,
+    "team_abbr": "PHI"
+  },
+  {
+    "name": "Jaelan Phillips",
+    "position": "REDG",
+    "ovr": 50,
+    "team_abbr": "PHI"
+  },
+  {
+    "name": "Braden Mann",
+    "position": "P",
+    "ovr": 79,
+    "team_abbr": "PHI"
+  },
+  {
+    "name": "Jake Elliott",
+    "position": "K",
+    "ovr": 79,
+    "team_abbr": "PHI"
+  },
+  {
+    "name": "Jihaad Campbell",
+    "position": "MIKE",
+    "ovr": 79,
+    "team_abbr": "PHI"
+  },
+  {
+    "name": "Reed Blankenship",
+    "position": "FS",
+    "ovr": 79,
+    "team_abbr": "PHI"
+  },
+  {
+    "name": "Jaire Alexander",
+    "position": "CB",
+    "ovr": 78,
+    "team_abbr": "PHI"
+  },
+  {
+    "name": "Nakobe Dean",
+    "position": "MIKE",
+    "ovr": 78,
+    "team_abbr": "PHI"
+  },
+  {
+    "name": "Brandon Graham",
+    "position": "LEDG",
+    "ovr": 55,
+    "team_abbr": "PHI"
+  },
+  {
+    "name": "Cam Jurgens",
+    "position": "C",
+    "ovr": 51,
+    "team_abbr": "PHI"
+  },
+  {
+    "name": "Tank Bigsby",
+    "position": "HB",
+    "ovr": 77,
+    "team_abbr": "PHI"
+  },
+  {
+    "name": "Michael Carter II",
+    "position": "CB",
+    "ovr": 76,
+    "team_abbr": "PHI"
+  },
+  {
+    "name": "A.J. Dillon",
+    "position": "HB",
+    "ovr": 75,
+    "team_abbr": "PHI"
+  },
+  {
+    "name": "Adoree' Jackson",
+    "position": "CB",
+    "ovr": 75,
+    "team_abbr": "PHI"
+  },
+  {
+    "name": "Josh Uche",
+    "position": "REDG",
+    "ovr": 75,
+    "team_abbr": "PHI"
+  },
+  {
+    "name": "Marcus Epps",
+    "position": "FS",
+    "ovr": 75,
+    "team_abbr": "PHI"
+  },
+  {
+    "name": "Moro Ojomo",
+    "position": "DT",
+    "ovr": 97,
+    "team_abbr": "PHI"
+  },
+  {
+    "name": "Andrew Mukuba",
+    "position": "SS",
+    "ovr": 74,
+    "team_abbr": "PHI"
+  },
+  {
+    "name": "Jahan Dotson",
+    "position": "WR",
+    "ovr": 74,
+    "team_abbr": "PHI"
+  },
+  {
+    "name": "CeeDee Lamb",
+    "position": "WR",
+    "ovr": 88,
+    "team_abbr": "DAL"
+  },
+  {
+    "name": "Dak Prescott",
+    "position": "QB",
+    "ovr": 91,
+    "team_abbr": "DAL"
+  },
+  {
+    "name": "Quinnen Williams",
+    "position": "DT",
+    "ovr": 92,
+    "team_abbr": "DAL"
+  },
+  {
+    "name": "George Pickens",
+    "position": "WR",
+    "ovr": 88,
+    "team_abbr": "DAL"
+  },
+  {
+    "name": "Tyler Smith",
+    "position": "LG",
+    "ovr": 73,
+    "team_abbr": "DAL"
+  },
+  {
+    "name": "Brandon Aubrey",
+    "position": "K",
+    "ovr": 87,
+    "team_abbr": "DAL"
+  },
+  {
+    "name": "Javonte Williams",
+    "position": "HB",
+    "ovr": 85,
+    "team_abbr": "DAL"
+  },
+  {
+    "name": "DaRon Bland",
+    "position": "CB",
+    "ovr": 82,
+    "team_abbr": "DAL"
+  },
+  {
+    "name": "Jake Ferguson",
+    "position": "TE",
+    "ovr": 87,
+    "team_abbr": "DAL"
+  },
+  {
+    "name": "Bryan Anger",
+    "position": "P",
+    "ovr": 79,
+    "team_abbr": "DAL"
+  },
+  {
+    "name": "Kenny Clark",
+    "position": "DT",
+    "ovr": 95,
+    "team_abbr": "DAL"
+  },
+  {
+    "name": "Malik Hooker",
+    "position": "FS",
+    "ovr": 78,
+    "team_abbr": "DAL"
+  },
+  {
+    "name": "DeMarvion Overshown",
+    "position": "WILL",
+    "ovr": 77,
+    "team_abbr": "DAL"
+  },
+  {
+    "name": "Osa Odighizuwa",
+    "position": "DT",
+    "ovr": 97,
+    "team_abbr": "DAL"
+  },
+  {
+    "name": "Jonathan Mingo",
+    "position": "WR",
+    "ovr": 81,
+    "team_abbr": "DAL"
+  },
+  {
+    "name": "Andrew Thomas",
+    "position": "LT",
+    "ovr": 78,
+    "team_abbr": "NYG"
+  },
+  {
+    "name": "Dexter Lawrence II",
+    "position": "DT",
+    "ovr": 97,
+    "team_abbr": "NYG"
+  },
+  {
+    "name": "Brian Burns",
+    "position": "REDG",
+    "ovr": 89,
+    "team_abbr": "NYG"
+  },
+  {
+    "name": "Malik Nabers",
+    "position": "WR",
+    "ovr": 86,
+    "team_abbr": "NYG"
+  },
+  {
+    "name": "Jevon Holland",
+    "position": "FS",
+    "ovr": 83,
+    "team_abbr": "NYG"
+  },
+  {
+    "name": "Wan'Dale Robinson",
+    "position": "WR",
+    "ovr": 83,
+    "team_abbr": "NYG"
+  },
+  {
+    "name": "Tyrone Tracy Jr.",
+    "position": "HB",
+    "ovr": 79,
+    "team_abbr": "NYG"
+  },
+  {
+    "name": "Kayvon Thibodeaux",
+    "position": "LEDG",
+    "ovr": 78,
+    "team_abbr": "NYG"
+  },
+  {
+    "name": "Theo Johnson",
+    "position": "TE",
+    "ovr": 84,
+    "team_abbr": "NYG"
+  },
+  {
+    "name": "Dane Belton",
+    "position": "SS",
+    "ovr": 76,
+    "team_abbr": "NYG"
+  },
+  {
+    "name": "Devin Singletary",
+    "position": "HB",
+    "ovr": 76,
+    "team_abbr": "NYG"
+  },
+  {
+    "name": "Jon Runyan",
+    "position": "LG",
+    "ovr": 76,
+    "team_abbr": "NYG"
+  },
+  {
+    "name": "Deonte Banks",
+    "position": "CB",
+    "ovr": 75,
+    "team_abbr": "NYG"
+  },
+  {
+    "name": "Roy Robertson-Harris",
+    "position": "DT",
+    "ovr": 95,
+    "team_abbr": "NYG"
+  },
+  {
+    "name": "Laremy Tunsil",
+    "position": "LT",
+    "ovr": 78,
+    "team_abbr": "WAS"
+  },
+  {
+    "name": "Terry McLaurin",
+    "position": "WR",
+    "ovr": 90,
+    "team_abbr": "WAS"
+  },
+  {
+    "name": "Da'Ron Payne",
+    "position": "DT",
+    "ovr": 94,
+    "team_abbr": "WAS"
+  },
+  {
+    "name": "Marshon Lattimore",
+    "position": "CB",
+    "ovr": 84,
+    "team_abbr": "WAS"
+  },
+  {
+    "name": "Deebo Samuel",
+    "position": "WR",
+    "ovr": 81,
+    "team_abbr": "WAS"
+  },
+  {
+    "name": "Von Miller",
+    "position": "LEDG",
+    "ovr": 81,
+    "team_abbr": "WAS"
+  },
+  {
+    "name": "Dorance Armstrong",
+    "position": "LEDG",
+    "ovr": 92,
+    "team_abbr": "WAS"
+  },
+  {
+    "name": "Frankie Luvu",
+    "position": "WILL",
+    "ovr": 79,
+    "team_abbr": "WAS"
+  },
+  {
+    "name": "Jayden Daniels",
+    "position": "QB",
+    "ovr": 79,
+    "team_abbr": "WAS"
+  },
+  {
+    "name": "Zach Ertz",
+    "position": "TE",
+    "ovr": 86,
+    "team_abbr": "WAS"
+  },
+  {
+    "name": "Austin Ekeler",
+    "position": "HB",
+    "ovr": 76,
+    "team_abbr": "WAS"
+  },
+  {
+    "name": "Jer'Zhan Newton",
+    "position": "DT",
+    "ovr": 95,
+    "team_abbr": "WAS"
+  },
+  {
+    "name": "George Kittle",
+    "position": "TE",
+    "ovr": 85,
+    "team_abbr": "SF"
+  },
+  {
+    "name": "Christian McCaffrey",
+    "position": "HB",
+    "ovr": 96,
+    "team_abbr": "SF"
+  },
+  {
+    "name": "Nick Bosa",
+    "position": "LEDG",
+    "ovr": 97,
+    "team_abbr": "SF"
+  },
+  {
+    "name": "Brock Purdy",
+    "position": "QB",
+    "ovr": 86,
+    "team_abbr": "SF"
+  },
+  {
+    "name": "Brandon Aiyuk",
+    "position": "WR",
+    "ovr": 84,
+    "team_abbr": "SF"
+  },
+  {
+    "name": "Deommodore Lenoir",
+    "position": "CB",
+    "ovr": 81,
+    "team_abbr": "SF"
+  },
+  {
+    "name": "Jauan Jennings",
+    "position": "WR",
+    "ovr": 81,
+    "team_abbr": "SF"
+  },
+  {
+    "name": "Ricky Pearsall",
+    "position": "WR",
+    "ovr": 80,
+    "team_abbr": "SF"
+  },
+  {
+    "name": "Kendrick Bourne",
+    "position": "WR",
+    "ovr": 84,
+    "team_abbr": "SF"
+  },
+  {
+    "name": "Mykel Williams",
+    "position": "REDG",
+    "ovr": 98,
+    "team_abbr": "SF"
+  },
+  {
+    "name": "Yetur Gross-Matos",
+    "position": "LEDG",
+    "ovr": 94,
+    "team_abbr": "SF"
+  },
+  {
+    "name": "Clelin Ferrell",
+    "position": "REDG",
+    "ovr": 96,
+    "team_abbr": "SF"
+  },
+  {
+    "name": "Kevin Givens",
+    "position": "DT",
+    "ovr": 90,
+    "team_abbr": "SF"
+  },
+  {
+    "name": "Alfred Collins",
+    "position": "DT",
+    "ovr": 95,
+    "team_abbr": "SF"
+  },
+  {
+    "name": "Jaxon Smith-Njigba",
+    "position": "WR",
+    "ovr": 94,
+    "team_abbr": "SEA"
+  },
+  {
+    "name": "Devon Witherspoon",
+    "position": "CB",
+    "ovr": 90,
+    "team_abbr": "SEA"
+  },
+  {
+    "name": "Kenneth Walker",
+    "position": "HB",
+    "ovr": 88,
+    "team_abbr": "SEA"
+  },
+  {
+    "name": "Leonard Williams",
+    "position": "DT",
+    "ovr": 99,
+    "team_abbr": "SEA"
+  },
+  {
+    "name": "DeMarcus Lawrence",
+    "position": "LEDG",
+    "ovr": 85,
+    "team_abbr": "SEA"
+  },
+  {
+    "name": "Julian Love",
+    "position": "FS",
+    "ovr": 85,
+    "team_abbr": "SEA"
+  },
+  {
+    "name": "Michael Dickson",
+    "position": "P",
+    "ovr": 85,
+    "team_abbr": "SEA"
+  },
+  {
+    "name": "Cooper Kupp",
+    "position": "WR",
+    "ovr": 84,
+    "team_abbr": "SEA"
+  },
+  {
+    "name": "Ernest Jones",
+    "position": "MIKE",
+    "ovr": 82,
+    "team_abbr": "SEA"
+  },
+  {
+    "name": "Jason Myers",
+    "position": "K",
+    "ovr": 82,
+    "team_abbr": "SEA"
+  },
+  {
+    "name": "Zach Charbonnet",
+    "position": "HB",
+    "ovr": 82,
+    "team_abbr": "SEA"
+  },
+  {
+    "name": "Byron Murphy",
+    "position": "DT",
+    "ovr": 91,
+    "team_abbr": "SEA"
+  },
+  {
+    "name": "Tariq Woolen",
+    "position": "CB",
+    "ovr": 81,
+    "team_abbr": "SEA"
+  },
+  {
+    "name": "Rashid Shaheed",
+    "position": "WR",
+    "ovr": 79,
+    "team_abbr": "SEA"
+  },
+  {
+    "name": "Jarran Reed",
+    "position": "DT",
+    "ovr": 90,
+    "team_abbr": "SEA"
+  },
+  {
+    "name": "AJ Barner",
+    "position": "TE",
+    "ovr": 88,
+    "team_abbr": "SEA"
+  },
+  {
+    "name": "Matthew Stafford",
+    "position": "QB",
+    "ovr": 98,
+    "team_abbr": "LA"
+  },
+  {
+    "name": "Puka Nacua",
+    "position": "WR",
+    "ovr": 97,
+    "team_abbr": "LA"
+  },
+  {
+    "name": "Davante Adams",
+    "position": "WR",
+    "ovr": 90,
+    "team_abbr": "LA"
+  },
+  {
+    "name": "Kyren Williams",
+    "position": "HB",
+    "ovr": 89,
+    "team_abbr": "LA"
+  },
+  {
+    "name": "Jared Verse",
+    "position": "LEDG",
+    "ovr": 88,
+    "team_abbr": "LA"
+  },
+  {
+    "name": "Kobie Turner",
+    "position": "DT",
+    "ovr": 91,
+    "team_abbr": "LA"
+  },
+  {
+    "name": "Byron Young",
+    "position": "REDG",
+    "ovr": 84,
+    "team_abbr": "LA"
+  },
+  {
+    "name": "Kamren Curl",
+    "position": "SS",
+    "ovr": 84,
+    "team_abbr": "LA"
+  },
+  {
+    "name": "Poona Ford",
+    "position": "DT",
+    "ovr": 95,
+    "team_abbr": "LA"
+  },
+  {
+    "name": "Kamren Kinchens",
+    "position": "FS",
+    "ovr": 81,
+    "team_abbr": "LA"
+  },
+  {
+    "name": "Decobie Durant",
+    "position": "CB",
+    "ovr": 80,
+    "team_abbr": "LA"
+  },
+  {
+    "name": "Rob Havenstein",
+    "position": "RT",
+    "ovr": 79,
+    "team_abbr": "LA"
+  },
+  {
+    "name": "Blake Corum",
+    "position": "HB",
+    "ovr": 78,
+    "team_abbr": "LA"
+  },
+  {
+    "name": "Roger McCreary",
+    "position": "CB",
+    "ovr": 78,
+    "team_abbr": "LA"
+  },
+  {
+    "name": "Tyler Davis",
+    "position": "DT",
+    "ovr": 90,
+    "team_abbr": "LA"
+  },
+  {
+    "name": "Colby Parkinson",
+    "position": "TE",
+    "ovr": 84,
+    "team_abbr": "LA"
+  },
+  {
+    "name": "Tyler Higbee",
+    "position": "TE",
+    "ovr": 89,
+    "team_abbr": "LA"
+  },
+  {
+    "name": "Jordan Whittington",
+    "position": "WR",
+    "ovr": 88,
+    "team_abbr": "LA"
+  },
+  {
+    "name": "Trey McBride",
+    "position": "TE",
+    "ovr": 85,
+    "team_abbr": "ARI"
+  },
+  {
+    "name": "Budda Baker",
+    "position": "SS",
+    "ovr": 90,
+    "team_abbr": "ARI"
+  },
+  {
+    "name": "Josh Sweat",
+    "position": "REDG",
+    "ovr": 84,
+    "team_abbr": "ARI"
+  },
+  {
+    "name": "Jalen Thompson",
+    "position": "FS",
+    "ovr": 83,
+    "team_abbr": "ARI"
+  },
+  {
+    "name": "James Conner",
+    "position": "HB",
+    "ovr": 83,
+    "team_abbr": "ARI"
+  },
+  {
+    "name": "Calais Campbell",
+    "position": "DT",
+    "ovr": 93,
+    "team_abbr": "ARI"
+  },
+  {
+    "name": "Michael Wilson",
+    "position": "WR",
+    "ovr": 81,
+    "team_abbr": "ARI"
+  },
+  {
+    "name": "Marvin Harrison Jr.",
+    "position": "WR",
+    "ovr": 80,
+    "team_abbr": "ARI"
+  },
+  {
+    "name": "Mack Wilson",
+    "position": "WILL",
+    "ovr": 79,
+    "team_abbr": "ARI"
+  },
+  {
+    "name": "Walter Nolen",
+    "position": "DT",
+    "ovr": 97,
+    "team_abbr": "ARI"
+  },
+  {
+    "name": "Trey Benson",
+    "position": "HB",
+    "ovr": 77,
+    "team_abbr": "ARI"
+  },
+  {
+    "name": "Dalvin Tomlinson",
+    "position": "DT",
+    "ovr": 94,
+    "team_abbr": "ARI"
+  },
+  {
+    "name": "Kyler Murray",
+    "position": "QB",
+    "ovr": 75,
+    "team_abbr": "ARI"
+  },
+  {
+    "name": "Bilal Nichols",
+    "position": "DT",
+    "ovr": 92,
+    "team_abbr": "ARI"
+  }
+]

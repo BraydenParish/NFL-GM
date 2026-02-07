@@ -1,0 +1,112 @@
+{
+  "timestamp": "2026-01-26T18:44:44.035199",
+  "calibration_meta": {
+    "id": 1,
+    "created_at": "2026-01-25T20:44:49.038470",
+    "seasons_start": 2021,
+    "seasons_end": 2026,
+    "season_type": "REG",
+    "week_max": null,
+    "config_hash": "5f4b0730265c",
+    "ratings_source": "player_ratings",
+    "calibration_version": "1.0"
+  },
+  "games_simulated": 50,
+  "passed": false,
+  "mean_checks": [
+    {
+      "name": "comp_rate",
+      "passed": false,
+      "expected": 0.648,
+      "actual": 0.4953940634595701,
+      "tolerance": 0.05,
+      "diff_pct": -23.550298848831776
+    },
+    {
+      "name": "ypa",
+      "passed": false,
+      "expected": 7.1,
+      "actual": 6.393722279085637,
+      "tolerance": 0.05,
+      "diff_pct": -9.947573534005112
+    },
+    {
+      "name": "yards_per_carry",
+      "passed": false,
+      "expected": 4.3,
+      "actual": 2.742014742014742,
+      "tolerance": 0.05,
+      "diff_pct": -36.23221530198275
+    }
+  ],
+  "distribution_checks": [
+    {
+      "name": "comp_rate_p50",
+      "passed": false,
+      "expected": 0.65,
+      "actual": 0.5,
+      "tolerance": 0.1,
+      "diff_pct": -23.076923076923077
+    },
+    {
+      "name": "ypc_p50",
+      "passed": false,
+      "expected": 4.3,
+      "actual": 2.425728920409772,
+      "tolerance": 0.1,
+      "diff_pct": -43.58769952535414
+    }
+  ],
+  "tail_checks": [
+    {
+      "name": "shutout_rate",
+      "passed": false,
+      "expected": 0.01,
+      "actual": 0.05,
+      "tolerance": 0.02,
+      "diff_pct": 400.0
+    },
+    {
+      "name": "high_score_rate",
+      "passed": false,
+      "expected": 0.05,
+      "actual": 0.0,
+      "tolerance": 0.5,
+      "diff_pct": -100.0
+    },
+    {
+      "name": "turnover_heavy_rate",
+      "passed": true,
+      "expected": 0.025,
+      "actual": 0.0,
+      "tolerance": 0.05,
+      "diff_pct": -100.0
+    }
+  ],
+  "fairness_checks": [
+    {
+      "name": "determinism",
+      "passed": true,
+      "expected": 1.0,
+      "actual": 1.0,
+      "tolerance": 0.0,
+      "diff_pct": 0.0
+    },
+    {
+      "name": "home_advantage_balance",
+      "passed": true,
+      "expected": 0.55,
+      "actual": 0.5,
+      "tolerance": 0.15,
+      "diff_pct": -9.090909090909099
+    }
+  ],
+  "totals": {
+    "pass_att": 2931,
+    "pass_cmp": 1452,
+    "pass_yds": 18740,
+    "rush_att": 2442,
+    "rush_yds": 6696,
+    "team_games": 100
+  }
+}
